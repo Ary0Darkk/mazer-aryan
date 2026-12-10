@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ title }} - {{ web_title }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     {% block stylesfirst %}{% endblock %}
     <link rel="stylesheet" href="assets/scss/app.scss">
     <link rel="stylesheet" href="assets/scss/themes/dark/app-dark.scss">
@@ -20,10 +23,60 @@
             {% include "src/layouts/sidebar.html" %}
         </div>
         <div id="main">
-            <header class="mb-3">
-                <a href="#" class="burger-btn d-block d-xl-none">
-                    <i class="bi bi-justify fs-3"></i>
-                </a>
+            <header class="pulse-topbar d-flex flex-wrap align-items-center justify-content-between gap-3">
+                <div class="d-flex align-items-center gap-3 flex-grow-1">
+                    <a href="#" class="burger-btn d-inline-flex align-items-center justify-content-center d-xl-none text-body" aria-label="Toggle navigation">
+                        <i class="bi bi-list fs-3"></i>
+                    </a>
+                    <div class="pulse-search-wrap d-none d-sm-block">
+                        <i class="bi bi-search pulse-search-icon"></i>
+                        <input type="search" id="globalQuickSearch" class="form-control form-control-sm" placeholder="Search accounts, regions, or pages..." aria-label="Quick search">
+                        <span class="pulse-kbd">Ctrl K</span>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center gap-2 gap-md-3">
+                    <span class="pulse-sync-pill d-none d-md-inline-flex" id="topbarSyncPill" title="External data binding status">
+                        <span class="pulse-dot"></span>
+                        <span id="topbarSyncLabel">data.json &bull; Synced</span>
+                    </span>
+
+                    <div class="dropdown">
+                        <button class="btn btn-sm btn-light position-relative rounded-circle p-2 lh-1" type="button" id="topbarNotifBtn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifications">
+                            <i class="bi bi-bell fs-6"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" id="topbarNotifBadge">0</span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end shadow-lg p-0" style="min-width: 21rem;" aria-labelledby="topbarNotifBtn">
+                            <div class="d-flex align-items-center justify-content-between px-3 py-2 border-bottom">
+                                <h6 class="mb-0 fw-bold">Live Alerts</h6>
+                                <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none" id="markAllNotifRead">Mark all read</button>
+                            </div>
+                            <div id="topbarNotifList" class="p-2" style="max-height: 280px; overflow-y: auto;">
+                                <div class="text-muted small px-2 py-3 text-center">Loading alerts...</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center gap-2 text-decoration-none dropdown-toggle" id="topbarUserMenu" data-bs-toggle="dropdown" aria-expanded="false">
+                            <div class="avatar avatar-md">
+                                <img src="assets/static/images/faces/1.jpg" alt="Profile avatar" id="topbarUserAvatar">
+                            </div>
+                            <div class="d-none d-lg-block text-start lh-sm">
+                                <div class="fw-semibold text-body small" id="topbarUserName">Aryan Sharma</div>
+                                <div class="text-muted" style="font-size: 0.72rem;" id="topbarUserRole">VP of Operations</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="topbarUserMenu">
+                            <li><h6 class="dropdown-header" id="topbarUserEmail">aryan@pulseops.io</h6></li>
+                            <li><a class="dropdown-item" href="index.html"><i class="bi bi-grid me-2"></i>Overview Dashboard</a></li>
+                            <li><a class="dropdown-item" href="analytics.html"><i class="bi bi-graph-up me-2"></i>Revenue &amp; Cohorts</a></li>
+                            <li><a class="dropdown-item" href="customers.html"><i class="bi bi-people me-2"></i>Customers &amp; Orders</a></li>
+                            <li><a class="dropdown-item" href="account-profile.html"><i class="bi bi-person me-2"></i>Account Profile</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><button type="button" class="dropdown-item text-danger" id="topbarResetDataBtn"><i class="bi bi-arrow-counterclockwise me-2"></i>Reset Demo Data</button></li>
+                        </ul>
+                    </div>
+                </div>
             </header>
             {% block content %}{% endblock %}
             {% include '../partials/footer.html' %}
@@ -31,12 +84,15 @@
     </div>
     <script src="assets/static/js/components/dark.js"></script>
     <script src="assets/extensions/perfect-scrollbar/perfect-scrollbar.min.js"></script>
-    
+
     {% if isDev %}
     <script src="assets/js/app.js" type="module"></script>
     {% else %}
     <script src="assets/compiled/js/app.js"></script>
     {% endif %}
+
+    <script src="assets/static/js/services/dataService.js"></script>
+    <script src="assets/static/js/components/topbar.js"></script>
 
     {% block js %}{% endblock %}
 </body>
