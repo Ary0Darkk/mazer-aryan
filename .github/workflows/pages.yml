@@ -26,8 +26,6 @@ jobs:
         run: npm install --ignore-scripts --legacy-peer-deps && node node_modules/esbuild/install.js
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Build production bundle
         run: npm run build
       - name: Upload Pages artifact
