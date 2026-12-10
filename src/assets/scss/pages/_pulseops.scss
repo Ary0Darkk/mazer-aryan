@@ -1,0 +1,321 @@
+// PulseOps Custom UI & Component Styling
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono {
+  font-family: $font-family-monospace;
+}
+
+.text-teal {
+  color: #0d9488 !important;
+}
+
+.bg-light-teal {
+  background-color: rgba(13, 148, 136, 0.14);
+  color: #0f766e;
+}
+
+// Brand logo in sidebar
+.pulse-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+
+  .pulse-brand-mark {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+
+  .pulse-brand-text {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: $headings-color;
+    line-height: 1;
+  }
+
+  .pulse-brand-tag {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.18rem 0.45rem;
+    border-radius: 999px;
+    background: rgba($primary, 0.12);
+    color: $primary;
+  }
+}
+
+// Sidebar subtle divider border
+.sidebar-wrapper {
+  border-right: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+// Top Utility Header Bar
+.pulse-topbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 0.9rem;
+  padding: 0.65rem 1.15rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03);
+}
+
+.pulse-search-wrap {
+  position: relative;
+  min-width: 220px;
+  max-width: 340px;
+  width: 100%;
+
+  .pulse-search-icon {
+    position: absolute;
+    left: 0.85rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $text-muted;
+    pointer-events: none;
+  }
+
+  .form-control {
+    padding-left: 2.3rem;
+    padding-right: 3.4rem;
+    border-radius: 0.65rem;
+    font-size: 0.875rem;
+  }
+
+  .pulse-kbd {
+    position: absolute;
+    right: 0.65rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.7rem;
+    font-family: $font-family-monospace;
+    padding: 0.1rem 0.4rem;
+    border-radius: 0.35rem;
+    background: rgba(100, 116, 139, 0.12);
+    color: $text-muted;
+    pointer-events: none;
+  }
+}
+
+.pulse-sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.1);
+  color: #047857;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+
+  .pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.6);
+    animation: pulseLive 2.2s infinite;
+  }
+}
+
+@keyframes pulseLive {
+  0% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
+// Cards & KPI Cards
+.card {
+  border: 1px solid rgba(15, 23, 42, 0.07) !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.kpi-card {
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+    border-color: rgba($primary, 0.25) !important;
+  }
+
+  .kpi-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .kpi-value {
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    color: $headings-color;
+  }
+
+  .kpi-delta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 999px;
+  }
+}
+
+// Segmented timeframe controls
+.pulse-segmented {
+  background: rgba(100, 116, 139, 0.09);
+  padding: 0.25rem;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  gap: 0.2rem;
+
+  .btn {
+    border: none;
+    border-radius: 0.48rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.35rem 0.75rem;
+    color: $text-muted;
+    background: transparent;
+
+    &.active {
+      background: $white;
+      color: $primary;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.1);
+    }
+  }
+}
+
+// Status pills
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+
+  &::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  &.status-active {
+    background: rgba(16, 185, 129, 0.14);
+    color: #047857;
+  }
+  &.status-trial {
+    background: rgba(14, 165, 233, 0.14);
+    color: #0369a1;
+  }
+  &.status-at-risk {
+    background: rgba(245, 158, 11, 0.16);
+    color: #b45309;
+  }
+  &.status-churned {
+    background: rgba(239, 68, 68, 0.14);
+    color: #b91c1c;
+  }
+}
+
+// Interactive table rows
+.customer-row-clickable {
+  cursor: pointer;
+  transition: background-color 0.14s ease;
+}
+
+// Cohort heatmap cell
+.cohort-cell {
+  font-family: $font-family-monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 0.4rem;
+  padding: 0.35rem 0.5rem;
+  text-align: center;
+  display: block;
+}
+
+// Dark mode refinements
+html[data-bs-theme="dark"] {
+  .sidebar-wrapper {
+    border-right-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .pulse-topbar {
+    background: rgba(17, 24, 39, 0.85);
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .card {
+    border-color: rgba(255, 255, 255, 0.08) !important;
+  }
+
+  .pulse-segmented {
+    background: rgba(255, 255, 255, 0.06);
+
+    .btn.active {
+      background: #1e293b;
+      color: #a5b4fc;
+    }
+  }
+
+  .pulse-sync-pill {
+    background: rgba(16, 185, 129, 0.16);
+    color: #6ee7b7;
+    border-color: rgba(16, 185, 129, 0.3);
+  }
+
+  .bg-light-teal {
+    background-color: rgba(20, 184, 166, 0.18);
+    color: #5eead4;
+  }
+
+  .status-pill {
+    &.status-active {
+      color: #6ee7b7;
+    }
+    &.status-trial {
+      color: #7dd3fc;
+    }
+    &.status-at-risk {
+      color: #fcd34d;
+    }
+    &.status-churned {
+      color: #fca5a5;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-sync-pill .pulse-dot {
+    animation: none;
+  }
+  .card,
+  .kpi-card {
+    transition: none;
+  }
+}
+
