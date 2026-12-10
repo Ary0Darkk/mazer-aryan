@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "productName": "PulseOps",
+    "workspace": "Global SaaS Operations",
+    "version": "2.4.0",
+    "lastSynced": "2026-12-10T20:30:00Z",
+    "currency": "USD"
+  },
+  "profile": {
+    "name": "Aryan Sharma",
+    "handle": "@aryansharma",
+    "role": "VP of Operations",
+    "email": "aryan@pulseops.io",
+    "avatar": "assets/static/images/faces/1.jpg"
+  },
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "Enterprise expansion closed",
+      "subtitle": "Northstar Logistics upgraded to 120 seats (+$2,400 MRR)",
+      "time": "12m ago",
+      "type": "success",
+      "icon": "bi-graph-up-arrow",
+      "unread": true
+    },
+    {
+      "id": "notif-2",
+      "title": "SLA threshold warning",
+      "subtitle": "2 high-priority tickets approaching 4h response SLA",
+      "time": "38m ago",
+      "type": "warning",
+      "icon": "bi-exclamation-triangle",
+      "unread": true
+    },
+    {
+      "id": "notif-3",
+      "title": "EU-West billing webhook synced",
+      "subtitle": "148 invoices reconciled with zero discrepancies",
+      "time": "2h ago",
+      "type": "primary",
+      "icon": "bi-check2-circle",
+      "unread": false
+    }
+  ],
+  "timeframes": {
+    "7d": {
+      "label": "Last 7 Days",
+      "categories": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "revenueSeries": [18400, 21200, 19800, 24600, 27900, 22100, 25400],
+      "targetSeries": [18000, 19000, 20000, 21500, 23000, 22000, 24000],
+      "kpis": {
+        "mrr": { "value": 159400, "delta": 6.4, "trend": "up", "subtitle": "vs prior 7 days" },
+        "workspaces": { "value": 1482, "delta": 4.1, "trend": "up", "subtitle": "58 new activated" },
+        "conversion": { "value": 4.8, "delta": 0.6, "trend": "up", "subtitle": "Trial to paid" },
+        "slaOpen": { "value": 14, "delta": -18.5, "trend": "down", "subtitle": "Avg reply 1h 42m" }
+      }
+    },
+    "30d": {
+      "label": "Last 30 Days",
+      "categories": ["W1", "W2", "W3", "W4"],
+      "revenueSeries": [112400, 126800, 134900, 148200],
+      "targetSeries": [110000, 120000, 130000, 140000],
+      "kpis": {
+        "mrr": { "value": 522300, "delta": 12.8, "trend": "up", "subtitle": "Net retention 114%" },
+        "workspaces": { "value": 2887, "delta": 9.3, "trend": "up", "subtitle": "241 new workspaces" },
+        "conversion": { "value": 5.2, "delta": 1.1, "trend": "up", "subtitle": "Trial to paid" },
+        "slaOpen": { "value": 23, "delta": -11.2, "trend": "down", "subtitle": "98.4% SLA met" }
+      }
+    },
+    "90d": {
+      "label": "Last 90 Days",
+      "categories": ["Oct W1", "Oct W3", "Nov W1", "Nov W3", "Dec W1", "Dec W2"],
+      "revenueSeries": [210500, 235000, 258400, 281200, 312900, 344600],
+      "targetSeries": [205000, 225000, 245000, 268000, 295000, 325000],
+      "kpis": {
+        "mrr": { "value": 1642600, "delta": 18.4, "trend": "up", "subtitle": "Quarterly expansion" },
+        "workspaces": { "value": 3410, "delta": 14.7, "trend": "up", "subtitle": "612 onboarded" },
+        "conversion": { "value": 5.6, "delta": 1.4, "trend": "up", "subtitle": "Trial to paid" },
+        "slaOpen": { "value": 31, "delta": -7.4, "trend": "down", "subtitle": "97.9% SLA met" }
+      }
+    },
+    "12m": {
+      "label": "Last 12 Months",
+      "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      "revenueSeries": [284000, 302000, 329000, 348000, 371000, 396000, 418000, 442000, 469000, 488000, 507000, 522300],
+      "targetSeries": [275000, 295000, 315000, 335000, 355000, 380000, 405000, 430000, 455000, 475000, 495000, 510000],
+      "kpis": {
+        "mrr": { "value": 4876300, "delta": 26.2, "trend": "up", "subtitle": "ARR run-rate $6.27M" },
+        "workspaces": { "value": 4190, "delta": 22.5, "trend": "up", "subtitle": "Annual active orgs" },
+        "conversion": { "value": 5.9, "delta": 1.9, "trend": "up", "subtitle": "Annual average" },
+        "slaOpen": { "value": 19, "delta": -24.0, "trend": "down", "subtitle": "Best annual SLA" }
+      }
+    }
+  },
+  "regions": [
+    {
+      "id": "na",
+      "name": "North America",
+      "workspaces": 1140,
+      "mrr": 238500,
+      "growthPct": 14.2,
+      "color": "#4F46E5",
+      "badgeClass": "text-primary",
+      "sparkline": [310, 420, 395, 480, 540, 515, 605, 645, 610, 690, 725, 780]
+    },
+    {
+      "id": "eu",
+      "name": "Europe",
+      "workspaces": 862,
+      "mrr": 154200,
+      "growthPct": 11.8,
+      "color": "#0D9488",
+      "badgeClass": "text-teal",
+      "sparkline": [240, 290, 310, 360, 345, 410, 430, 465, 490, 520, 555, 590]
+    },
+    {
+      "id": "apac",
+      "name": "APAC",
+      "workspaces": 625,
+      "mrr": 92400,
+      "growthPct": 19.6,
+      "color": "#F59E0B",
+      "badgeClass": "text-warning",
+      "sparkline": [140, 175, 210, 195, 240, 285, 310, 340, 375, 410, 455, 495]
+    },
+    {
+      "id": "latam",
+      "name": "LATAM",
+      "workspaces": 260,
+      "mrr": 37200,
+      "growthPct": 8.4,
+      "color": "#EF4444",
+      "badgeClass": "text-danger",
+      "sparkline": [80, 95, 110, 105, 125, 140, 138, 155, 165, 172, 190, 208]
+    }
+  ],
+  "planDistribution": {
+    "labels": ["Enterprise", "Growth", "Starter"],
+    "series": [48, 34, 18],
+    "colors": ["#4F46E5", "#0D9488", "#38BDF8"]
+  },
+  "customers": [
+    {
+      "id": "ACC-1042",
+      "company": "Northstar Logistics",
+      "contact": "Elena Rostova",
+      "email": "elena@northstar.io",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "region": "North America",
+      "plan": "Enterprise",
+      "mrr": 14800,
+      "seats": 120,
+      "usagePct": 92,
+      "status": "Active",
+      "joinedDate": "2025-03-14",
+      "lastActive": "12 mins ago",
+      "notes": "Expanded regional warehouse telemetry module in Q4. Renewal locked for 24 months."
+    },
+    {
+      "id": "ACC-1041",
+      "company": "Kestrel FinTech",
+      "contact": "Marcus Vance",
+      "email": "m.vance@kestrelfin.com",
+      "avatar": "assets/static/images/faces/2.jpg",
+      "region": "Europe",
+      "plan": "Enterprise",
+      "mrr": 11200,
+      "seats": 85,
+      "usagePct": 86,
+      "status": "Active",
+      "joinedDate": "2025-05-02",
+      "lastActive": "28 mins ago",
+      "notes": "Requested custom SAML SSO role mapping and EU data residency audit pack."
+    },
+    {
+      "id": "ACC-1039",
+      "company": "Verve Commerce",
+      "contact": "Priya Nair",
+      "email": "priya@vervecommerce.co",
+      "avatar": "assets/static/images/faces/3.jpg",
+      "region": "APAC",
+      "plan": "Growth",
+      "mrr": 4600,
+      "seats": 42,
+      "usagePct": 78,
+      "status": "Active",
+      "joinedDate": "2025-08-19",
+      "lastActive": "1 hour ago",
+      "notes": "Strong API webhook adoption across SG and IN storefronts."
+    },
+    {
+      "id": "ACC-1037",
+      "company": "Solstice Health",
+      "contact": "Dr. Hannah Lin",
+      "email": "hlin@solsticehealth.org",
+      "avatar": "assets/static/images/faces/8.jpg",
+      "region": "North America",
+      "plan": "Enterprise",
+      "mrr": 16500,
+      "seats": 150,
+      "usagePct": 95,
+      "status": "Active",
+      "joinedDate": "2025-01-22",
+      "lastActive": "4 mins ago",
+      "notes": "HIPAA BAA signed. High dashboard export volume every Monday morning."
+    },
+    {
+      "id": "ACC-1035",
+      "company": "Atlas Robotics",
+      "contact": "Lukas Weber",
+      "email": "lweber@atlas-robotics.de",
+      "avatar": "assets/static/images/faces/4.jpg",
+      "region": "Europe",
+      "plan": "Growth",
+      "mrr": 3900,
+      "seats": 34,
+      "usagePct": 41,
+      "status": "At Risk",
+      "joinedDate": "2025-11-04",
+      "lastActive": "4 days ago",
+      "notes": "Seat utilization dropped after engineering reorg. CSM scheduled onboarding refresh."
+    },
+    {
+      "id": "ACC-1032",
+      "company": "Mercado Verde",
+      "contact": "Mateo Silva",
+      "email": "mateo@mercadoverde.br",
+      "avatar": "assets/static/images/faces/7.jpg",
+      "region": "LATAM",
+      "plan": "Growth",
+      "mrr": 3200,
+      "seats": 28,
+      "usagePct": 74,
+      "status": "Active",
+      "joinedDate": "2026-01-11",
+      "lastActive": "3 hours ago",
+      "notes": "Expanding fulfillment telemetry to Sao Paulo and Bogota hubs."
+    },
+    {
+      "id": "ACC-1029",
+      "company": "Helios Cloud",
+      "contact": "Chloe Bennett",
+      "email": "chloe@helioscloud.dev",
+      "avatar": "assets/static/images/faces/6.jpg",
+      "region": "North America",
+      "plan": "Starter",
+      "mrr": 890,
+      "seats": 12,
+      "usagePct": 68,
+      "status": "Trial",
+      "joinedDate": "2026-11-28",
+      "lastActive": "45 mins ago",
+      "notes": "14-day enterprise trial evaluating real-time alert webhooks."
+    },
+    {
+      "id": "ACC-1026",
+      "company": "Aether Biotech",
+      "contact": "Kenji Takahashi",
+      "email": "ktakahashi@aetherbio.jp",
+      "avatar": "assets/static/images/faces/2.jpg",
+      "region": "APAC",
+      "plan": "Enterprise",
+      "mrr": 12900,
+      "seats": 96,
+      "usagePct": 89,
+      "status": "Active",
+      "joinedDate": "2025-06-17",
+      "lastActive": "19 mins ago",
+      "notes": "Using custom cohort exports and automated weekly Slack digests."
+    },
+    {
+      "id": "ACC-1024",
+      "company": "Boreal Media",
+      "contact": "Sofia Lindqvist",
+      "email": "sofia@borealmedia.se",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "region": "Europe",
+      "plan": "Starter",
+      "mrr": 750,
+      "seats": 9,
+      "usagePct": 22,
+      "status": "Churned",
+      "joinedDate": "2025-07-08",
+      "lastActive": "19 days ago",
+      "notes": "Consolidated BI tools internally; open to win-back offer in Q1."
+    },
+    {
+      "id": "ACC-1021",
+      "company": "Andes Energy",
+      "contact": "Camila Morales",
+      "email": "cmorales@andesenergy.cl",
+      "avatar": "assets/static/images/faces/3.jpg",
+      "region": "LATAM",
+      "plan": "Growth",
+      "mrr": 4100,
+      "seats": 38,
+      "usagePct": 81,
+      "status": "Active",
+      "joinedDate": "2026-02-19",
+      "lastActive": "2 hours ago",
+      "notes": "High uptime telemetry reliability score across remote solar sites."
+    },
+    {
+      "id": "ACC-1018",
+      "company": "Cinder Security",
+      "contact": "Devon Brooks",
+      "email": "dbrooks@cindersec.io",
+      "avatar": "assets/static/images/faces/1.jpg",
+      "region": "North America",
+      "plan": "Growth",
+      "mrr": 5400,
+      "seats": 48,
+      "usagePct": 84,
+      "status": "Trial",
+      "joinedDate": "2026-12-01",
+      "lastActive": "16 mins ago",
+      "notes": "Security compliance team reviewing SOC2 Type II report prior to annual PO."
+    },
+    {
+      "id": "ACC-1015",
+      "company": "Monsoon Retail",
+      "contact": "Ananya Verma",
+      "email": "ananya@monsoonretail.in",
+      "avatar": "assets/static/images/faces/8.jpg",
+      "region": "APAC",
+      "plan": "Growth",
+      "mrr": 3650,
+      "seats": 31,
+      "usagePct": 49,
+      "status": "At Risk",
+      "joinedDate": "2026-04-09",
+      "lastActive": "6 days ago",
+      "notes": "Waiting on POS connector patch v2.4.2; follow-up call set for Friday."
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb-1",
+      "author": "Elena Rostova",
+      "company": "Northstar Logistics",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "rating": 5,
+      "comment": "The new regional SLA breakdown cut our weekly ops review from 45 minutes to 10.",
+      "timestamp": "Today, 09:40"
+    },
+    {
+      "id": "fb-2",
+      "author": "Marcus Vance",
+      "company": "Kestrel FinTech",
+      "avatar": "assets/static/images/faces/2.jpg",
+      "rating": 5,
+      "comment": "Dark mode contrast and CSV export speed are noticeably sharper in this release.",
+      "timestamp": "Yesterday"
+    },
+    {
+      "id": "fb-3",
+      "author": "Priya Nair",
+      "company": "Verve Commerce",
+      "avatar": "assets/static/images/faces/3.jpg",
+      "rating": 4,
+      "comment": "Webhook latency telemetry helped us catch an APAC gateway retry spike early.",
+      "timestamp": "2 days ago"
+    },
+    {
+      "id": "fb-4",
+      "author": "Lukas Weber",
+      "company": "Atlas Robotics",
+      "avatar": "assets/static/images/faces/4.jpg",
+      "rating": 4,
+      "comment": "Would love saved filter presets for weekly engineering standups.",
+      "timestamp": "3 days ago"
+    }
+  ],
+  "teamMessages": [
+    {
+      "id": "msg-1",
+      "name": "Hank Schrader",
+      "handle": "@hschrader • RevOps",
+      "avatar": "assets/static/images/faces/4.jpg",
+      "message": "Q4 enterprise pipeline pacing 114% above target.",
+      "time": "14m ago"
+    },
+    {
+      "id": "msg-2",
+      "name": "Dean Winchester",
+      "handle": "@dwinchester • SRE",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "message": "EU-Central ingestion cluster scaled cleanly.",
+      "time": "42m ago"
+    },
+    {
+      "id": "msg-3",
+      "name": "Maya Patel",
+      "handle": "@mpatel • Success",
+      "avatar": "assets/static/images/faces/8.jpg",
+      "message": "Onboarding call booked with Atlas Robotics.",
+      "time": "1h ago"
+    }
+  ],
+  "analytics": {
+    "funnel": [
+      { "stage": "Website Visitors", "count": 48200, "pct": 100, "color": "primary" },
+      { "stage": "Workspace Signups", "count": 6420, "pct": 13.3, "color": "info" },
+      { "stage": "Activated Teams (3+ seats)", "count": 2890, "pct": 6.0, "color": "teal" },
+      { "stage": "Paid Conversions", "count": 1482, "pct": 3.1, "color": "success" }
+    ],
+    "channels": [
+      { "name": "Product-Led Organic", "leads": 2410, "conversion": 6.8, "mrr": 198400 },
+      { "name": "Enterprise Outbound", "leads": 680, "conversion": 14.2, "mrr": 182500 },
+      { "name": "Partner Marketplace", "leads": 1190, "conversion": 5.1, "mrr": 89200 },
+      { "name": "Developer Docs & SDK", "leads": 2140, "conversion": 3.4, "mrr": 52200 }
+    ],
+    "cohorts": [
+      { "cohort": "Jul 2026", "size": 312, "m1": 100, "m2": 94, "m3": 91, "m4": 89, "m5": 88, "m6": 87 },
+      { "cohort": "Aug 2026", "size": 348, "sizeNote": "", "m1": 100, "m2": 95, "m3": 92, "m4": 90, "m5": 89, "m6": null },
+      { "cohort": "Sep 2026", "size": 389, "m1": 100, "m2": 96, "m3": 93, "m4": 92, "m5": null, "m6": null },
+      { "cohort": "Oct 2026", "size": 420, "m1": 100, "m2": 96, "m3": 94, "m4": null, "m5": null, "m6": null },
+      { "cohort": "Nov 2026", "size": 456, "m1": 100, "m2": 97, "m3": null, "m4": null, "m5": null, "m6": null },
+      { "cohort": "Dec 2026", "size": 488, "m1": 100, "m2": null, "m3": null, "m4": null, "m5": null, "m6": null }
+    ]
+  }
+}
+
