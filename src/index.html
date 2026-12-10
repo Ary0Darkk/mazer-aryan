@@ -12,7 +12,8 @@
     <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3">
         <div>
             <h3 class="mb-1">Revenue &amp; Operations Overview</h3>
-            <p class="text-muted mb-0 small">Real-time SaaS telemetry bound to <code>data.json</code> &amp; mocked REST API endpoints.</p>
+            <p class="text-muted mb-0 small">Real-time SaaS telemetry bound to <code>data.json</code> &amp; mocked REST
+                API endpoints.</p>
         </div>
         <div class="d-flex flex-wrap align-items-center gap-2">
             <div class="pulse-segmented" role="group" aria-label="Timeframe filter" id="timeframeSwitcher">
@@ -29,16 +30,20 @@
                 <option value="LATAM">LATAM</option>
             </select>
             <div class="btn-group btn-group-sm" role="group" aria-label="Data source mode">
-                <button type="button" class="btn btn-outline-secondary active" id="modeJsonBtn" title="Load from static data.json">JSON</button>
-                <button type="button" class="btn btn-outline-secondary" id="modeApiBtn" title="Simulate 320ms REST API">Mock API</button>
+                <button type="button" class="btn btn-outline-secondary active" id="modeJsonBtn"
+                    title="Load from static data.json">JSON</button>
+                <button type="button" class="btn btn-outline-secondary" id="modeApiBtn"
+                    title="Simulate 320ms REST API">Mock API</button>
             </div>
-            <button type="button" class="btn btn-sm btn-outline-secondary" id="refreshDashboardBtn" title="Refresh telemetry">
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="refreshDashboardBtn"
+                title="Refresh telemetry">
                 <i class="bi bi-arrow-clockwise"></i>
             </button>
             <button type="button" class="btn btn-sm btn-outline-primary" id="exportJsonBtn">
                 <i class="bi bi-download me-1"></i>Export
             </button>
-            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#newAccountModal">
+            <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="modal"
+                data-bs-target="#newAccountModal">
                 <i class="bi bi-plus-lg me-1"></i>New Account
             </button>
         </div>
@@ -46,8 +51,10 @@
 </div>
 
 <div class="page-content">
-    <div id="dashboardErrorAlert" class="alert alert-danger d-none align-items-center justify-content-between" role="alert">
-        <div><i class="bi bi-exclamation-octagon me-2"></i><span id="dashboardErrorText">Unable to load telemetry data.</span></div>
+    <div id="dashboardErrorAlert" class="alert alert-danger d-none align-items-center justify-content-between"
+        role="alert">
+        <div><i class="bi bi-exclamation-octagon me-2"></i><span id="dashboardErrorText">Unable to load telemetry
+                data.</span></div>
         <button type="button" class="btn btn-sm btn-light" id="retryLoadBtn">Retry</button>
     </div>
 
@@ -140,7 +147,8 @@
                         <h4 class="mb-0">Revenue vs Target Velocity</h4>
                         <span class="text-muted small" id="revenueChartSubtitle">Last 30 Days &bull; All Regions</span>
                     </div>
-                    <span class="badge bg-light-primary text-primary font-mono" id="revenueVelocityBadge">Target Tracking</span>
+                    <span class="badge bg-light-primary text-primary font-mono" id="revenueVelocityBadge">Target
+                        Tracking</span>
                 </div>
                 <div class="card-body">
                     <div id="chart-revenue-velocity" style="min-height: 320px;"></div>
@@ -154,7 +162,8 @@
                         <h4 class="mb-0">Regional Performance</h4>
                         <span class="text-muted small">Click a region to filter</span>
                     </div>
-                    <button type="button" class="btn btn-sm btn-link text-decoration-none p-0 d-none" id="clearRegionBtn">Reset</button>
+                    <button type="button" class="btn btn-sm btn-link text-decoration-none p-0 d-none"
+                        id="clearRegionBtn">Reset</button>
                 </div>
                 <div class="card-body d-flex flex-column gap-3" id="regionalCardsContainer">
                     <div class="placeholder-glow">
@@ -171,24 +180,28 @@
     <section class="row g-4">
         <div class="col-12 col-xl-8 d-flex flex-column gap-4">
             <div class="card mb-0">
-                <div class="card-header d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                <div
+                    class="card-header d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
                     <div>
                         <h4 class="mb-0">Active Accounts &amp; Subscriptions</h4>
                         <span class="text-muted small">Click any account row to inspect details or update status</span>
                     </div>
                     <div class="d-flex flex-wrap align-items-center gap-2">
-                        <div class="btn-group btn-group-sm" role="group" aria-label="Account status filter" id="statusFilterGroup">
+                        <div class="btn-group btn-group-sm" role="group" aria-label="Account status filter"
+                            id="statusFilterGroup">
                             <button type="button" class="btn btn-outline-primary active" data-status="All">All</button>
                             <button type="button" class="btn btn-outline-primary" data-status="Active">Active</button>
                             <button type="button" class="btn btn-outline-primary" data-status="Trial">Trial</button>
                             <button type="button" class="btn btn-outline-primary" data-status="At Risk">At Risk</button>
                         </div>
-                        <a href="customers.html" class="btn btn-sm btn-light">Full Directory <i class="bi bi-arrow-right ms-1"></i></a>
+                        <a href="customers.html" class="btn btn-sm btn-light">Full Directory <i
+                                class="bi bi-arrow-right ms-1"></i></a>
                     </div>
                 </div>
                 <div class="card-body pt-0">
                     <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                        <input type="search" id="dashboardTableSearch" class="form-control form-control-sm" style="max-width: 280px;" placeholder="Filter by company, owner, or ID...">
+                        <input type="search" id="dashboardTableSearch" class="form-control form-control-sm"
+                            style="max-width: 280px;" placeholder="Filter by company, owner, or ID...">
                         <span class="text-muted small tabular-nums" id="accountsCountLabel">Showing 0 accounts</span>
                     </div>
                     <div class="table-responsive">
@@ -204,7 +217,8 @@
                             </thead>
                             <tbody id="customersTableBody">
                                 <tr>
-                                    <td colspan="5" class="text-center text-muted py-4">Loading accounts from data.json...</td>
+                                    <td colspan="5" class="text-center text-muted py-4">Loading accounts from
+                                        data.json...</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -254,7 +268,8 @@
                         <h4 class="mb-0">Ops Team Feed</h4>
                         <span class="text-muted small">Internal status updates</span>
                     </div>
-                    <button type="button" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#teamMessageModal">
+                    <button type="button" class="btn btn-sm btn-outline-primary" data-bs-toggle="modal"
+                        data-bs-target="#teamMessageModal">
                         <i class="bi bi-chat-left-text me-1"></i>Post
                     </button>
                 </div>
@@ -406,7 +421,8 @@
                 </div>
                 <div>
                     <label class="form-label small fw-semibold" for="newNotes">Notes</label>
-                    <textarea class="form-control" id="newNotes" rows="2" placeholder="Onboarding context or expansion notes..."></textarea>
+                    <textarea class="form-control" id="newNotes" rows="2"
+                        placeholder="Onboarding context or expansion notes..."></textarea>
                 </div>
             </div>
             <div class="modal-footer">
@@ -427,7 +443,8 @@
             </div>
             <div class="modal-body">
                 <label class="form-label small fw-semibold" for="teamMessageInput">Message</label>
-                <textarea class="form-control" id="teamMessageInput" rows="3" required placeholder="Share a deployment, billing, or customer health update..."></textarea>
+                <textarea class="form-control" id="teamMessageInput" rows="3" required
+                    placeholder="Share a deployment, billing, or customer health update..."></textarea>
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
