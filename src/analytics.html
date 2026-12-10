@@ -1,0 +1,124 @@
+{% set title = 'Revenue & Cohorts' %}
+{% set filename = 'analytics.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="page-heading mb-3">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div>
+            <h3 class="mb-1">Revenue &amp; Cohort Analytics</h3>
+            <p class="text-muted mb-0 small">Acquisition funnel, channel attribution, and monthly logo retention bound to <code>data.json</code>.</p>
+        </div>
+        <div class="d-flex gap-2">
+            <a href="index.html" class="btn btn-sm btn-outline-secondary"><i class="bi bi-arrow-left me-1"></i>Overview</a>
+            <button type="button" class="btn btn-sm btn-outline-primary" id="exportAnalyticsBtn"><i class="bi bi-download me-1"></i>Export Snapshot</button>
+        </div>
+    </div>
+</div>
+
+<div class="page-content">
+    <section class="row g-4 mb-4">
+        <div class="col-12 col-lg-5">
+            <div class="card h-100 mb-0">
+                <div class="card-header">
+                    <h4 class="mb-0">Activation &amp; Conversion Funnel</h4>
+                    <span class="text-muted small">Visitor-to-paid progression</span>
+                </div>
+                <div class="card-body d-flex flex-column gap-3" id="funnelContainer">
+                    <div class="text-muted small">Loading funnel metrics...</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-7">
+            <div class="card h-100 mb-0">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="mb-0">Channel Attribution &amp; MRR</h4>
+                        <span class="text-muted small">Attributed revenue and conversion rate by acquisition channel</span>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div id="chart-channel-attribution" style="min-height: 260px;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row g-4 mb-4">
+        <div class="col-12">
+            <div class="card mb-0">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="mb-0">Monthly Cohort Retention Matrix</h4>
+                        <span class="text-muted small">Percentage of retained workspaces across months 1&ndash;6</span>
+                    </div>
+                    <span class="badge bg-light-success text-success">Net Logo Retention &ge; 87%</span>
+                </div>
+                <div class="card-body pt-0">
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Cohort</th>
+                                    <th class="text-end">New Orgs</th>
+                                    <th class="text-center">Month 1</th>
+                                    <th class="text-center">Month 2</th>
+                                    <th class="text-center">Month 3</th>
+                                    <th class="text-center">Month 4</th>
+                                    <th class="text-center">Month 5</th>
+                                    <th class="text-center">Month 6</th>
+                                </tr>
+                            </thead>
+                            <tbody id="cohortTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row g-4">
+        <div class="col-12 col-lg-7">
+            <div class="card h-100 mb-0">
+                <div class="card-header">
+                    <h4 class="mb-0">12-Month Revenue Trajectory</h4>
+                    <span class="text-muted small">Actual monthly run-rate vs baseline plan</span>
+                </div>
+                <div class="card-body">
+                    <div id="chart-annual-trajectory" style="min-height: 280px;"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-5">
+            <div class="card h-100 mb-0">
+                <div class="card-header">
+                    <h4 class="mb-0">Channel Efficiency Breakdown</h4>
+                    <span class="text-muted small">Lead volume vs conversion performance</span>
+                </div>
+                <div class="card-body pt-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Channel</th>
+                                    <th class="text-end">Leads</th>
+                                    <th class="text-end">Conv.</th>
+                                    <th class="text-end">MRR</th>
+                                </tr>
+                            </thead>
+                            <tbody id="channelTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/extensions/apexcharts/apexcharts.min.js"></script>
+<script src="assets/static/js/pages/analytics.js"></script>
+{% endblock %}
+
