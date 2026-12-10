@@ -50,7 +50,7 @@
       <div class="d-flex align-items-start gap-2 p-2 rounded-3 ${
         n.unread ? "bg-light-primary bg-opacity-10" : ""
       }">
-        <div class="rounded-circle d-inline-flex align-items-center justify-content-center flex-shrink-0 bg-${escapeHtml(
+        <div class="rounded-circle pulse-notif-icon flex-shrink-0 bg-${escapeHtml(
           n.type || "primary"
         )} text-white" style="width: 34px; height: 34px;">
           <i class="bi ${escapeHtml(n.icon || "bi-bell")}"></i>
