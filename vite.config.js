@@ -30,7 +30,7 @@ const getVariables = (mode) => {
     Object.keys(files).forEach((filename) => {
         if (filename.includes('layouts')) filename = `layouts/${filename}`
         variables[filename + '.html'] = {
-            web_title: "Mazer Admin Dashboard",
+            web_title: "PulseOps — Mazer Admin Console",
             sidebarItems,
             horizontalMenuItems,
             isDev: mode === 'development'
@@ -52,9 +52,9 @@ const modulesToCopy = {
     flatpickr: true,
     filepond: true,
     "filepond-plugin-file-validate-size": true,
-    "filepond-plugin-file-validate-type": true, 
+    "filepond-plugin-file-validate-type": true,
     "filepond-plugin-image-crop": true,
-    "filepond-plugin-image-exif-orientation": true, 
+    "filepond-plugin-image-exif-orientation": true,
     "filepond-plugin-image-filter": true,
     "filepond-plugin-image-preview": true,
     "filepond-plugin-image-resize": true,
@@ -72,7 +72,7 @@ const modulesToCopy = {
     "toastify-js": false,
     "datatables.net": false,
     "datatables.net-bs5": false,
-    "simple-datatables": true, 
+    "simple-datatables": true,
     jsvectormap: true,
 }
 

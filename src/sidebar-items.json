@@ -1,12 +1,26 @@
 [
   {
-    "name": "Menu",
+    "name": "PulseOps Console",
     "isTitle": true
   },
   {
-    "name": "Dashboard",
+    "name": "Overview Dashboard",
     "url": "index.html",
     "icon": "grid-fill"
+  },
+  {
+    "name": "Revenue & Cohorts",
+    "url": "analytics.html",
+    "icon": "graph-up-arrow"
+  },
+  {
+    "name": "Customers & Orders",
+    "url": "customers.html",
+    "icon": "people-fill"
+  },
+  {
+    "name": "UI Reference",
+    "isTitle": true
   },
   {
     "name": "Components",
@@ -327,14 +341,14 @@
         "name": "JS Vector Map",
         "url": "ui-map-jsvectormap.html"
       },
-			{
-				"name": "Leaflet Map",
-				"url": "ui-map-leaflet.html"
-			},
-			{
-				"name": "OpenLayers Map",
-				"url": "ui-map-openlayers.html"
-			}
+      {
+        "name": "Leaflet Map",
+        "url": "ui-map-leaflet.html"
+      },
+      {
+        "name": "OpenLayers Map",
+        "url": "ui-map-openlayers.html"
+      }
     ]
   },
   {
